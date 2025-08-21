@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, sans-serif;
+  background-image: url('/static/cybersecurity-concept-collage-design.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+body::before,
+body::after {
+  display: none;
+}
+
+.container {
+  background-color: rgba(26, 26, 46, 0.9);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  color: #e0e0e0;
+  z-index: 2;
+  position: relative;
+}
+
+.upload-section {
+  margin: 20px 0;
+}
+
+.password-input {
+  padding: 5px;
+  margin: 10px 0;
+  width: 200px;
+  background-color: #2a2a3e;
+  border: 1px solid #3a3a5a;
+  color: #e0e0e0;
+  border-radius: 4px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+.status {
+  margin-top: 20px;
+  color: #d1d1d1;
+}
+
+input[type="file"] {
+  color: #e0e0e0;
+}
